@@ -1,0 +1,6 @@
+# Reviewed public release candidate; not submitted to the Gallery.
+homepage: "https://growthwinger.com/"
+documentation: "https://growthwinger.com/en/tools/gtm-profit-based-conversion-value/"
+versions:
+  - sha: "0bb1704656491a2eb3e718b073e16e8f2192562e"
+    changeNotes: "RC2 candidate; passed 120 native GTM tests. Gallery submission pending."
