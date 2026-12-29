@@ -1,3 +1,11 @@
+﻿___TERMS_OF_SERVICE___
+
+By creating or modifying this file you agree to Google Tag Manager's Community
+Template Gallery Developer Terms of Service available at
+https://developers.google.com/tag-manager/gallery-tos (or such other URL as
+Google may provide), as modified from time to time.
+
+
 ___INFO___
 
 {
@@ -6,11 +14,6 @@ ___INFO___
   "version": 1,
   "securityGroups": [],
   "displayName": "GrowthWinger Profit-Based Conversion Value",
-  "brand": {
-    "id": "brand_dummy",
-    "displayName": "",
-    "thumbnail": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAACXBIWXMAAAsTAAALEwEAmpwYAAAICUlEQVR4nO1d+XNOVxj2L9w22hD7WpQmxBZtLbXvDRHEEktRYteiqhGhVKMNIRFLBGkRguhCrEmmorKhQsWaRJYpuXwJvux5O++ZYTIGX865yzn3++4z8/6QGZJzn+fes7znvM+pAya4og7fP2/CFIAzTAE4wxSAM0wBOMMUgDNMATjDFIAzhBLg2bNnkJaWDvsPREPgmnUwa7YfjBnrA/0GDoHen/V/Gf0HDQWfib6wYNES+OHHjRB7/De4ffsOVFZWgtHAVYDy8nI4dy4evlu1mpBc17kBSE7OzOHSqBmM8hoLwZtC4PKVq2AE6C5AdXU1IX2O33xo1vIDRYTbCrdOXcmXdPNmJoCjC/D06VMI37ET3Lt6aEq69IYY6ekFf544CVVVVeBQApSVlUPknn3Qqk17LsRLr0SX7h/Dsdjj5Eu0ewEOHDwEbT505U669JrAMSf98hWwSwGysrPJYMibZMlGvPtefTKTwtmX3QiAU0icjfAmV6KITp27w9V/roGhBbBarWRmw5tMiTGcXRqTscqQAsjyYxgwaBh3EiUVYu78RVBRUQGGEeDuvXvkE+ZNnKRiTPKdBqWlpSC8AEi+VrOcRk1bQp++A2DKtBmw5OtlsGr1mpcxf+FiGD9hMnh80gveq9dQk7//+WhvKC0rA2EFePAgF9q7dlLtgV0aNYPJU6aTfvjWrdtU6Yz09Msk/TBshCeZ2ajVJhQZf79wAjx5YlFtRTt46AiIOXIUSkpKVHmggoICCNkSCq4du6jSvplfzgGhBMCMo6eXt+IHGz1mnKYLIWzn0WOxqrwoKKgwAqz0D1D0MO5dPCA+IRH0QkVFBWzbvgMaNG7O3Gan913g/Pl4/gLExyfAO3XrMT0E/r8VK/1V62pYxqzhI0cxi4C5rEJZBm4CYL/froMbU+ObNG8FJ+NOAW9UVlbCmrXrmF8i36lf8BMAFygsjUbRbtz4F0TC/gPRTNNXXC3TzNBUEwAHS5bp3UduncmnLyJOnIyjEgHXBbjuURs2BcC8OUuaARdo97OyQGQcPRZLBti3PUfrth3gcMwRzdpgU4BTp88wfaqpqWlgBARvCnnjpAEPBWCeS0vYFGDgYPq3f1/UL2AUVFdXk8G1Zvt79u5LTmfogbcKcCHpIjX5k3yngp6oqCqFLEuqosjITYC+Y9zBY2g7CIkKgLvypdf+O0tpvr4CzJg1m4r8pi1aw6PCQtATltJ8CErqqUskPYjUT4CioiKo37AplQB46kFvWOxVAMxK0pCPyS+tM4cOJQAeCaQRYHfkXuABiz0KgPu79Ro0oer79dpBcggBTp85S/X2f7V0OfCCxR4FWLd+A5UAl5KTgRcs9igAzaGqlq3bcT0WbrFHAZDU2gowdfpM4AmLvQlQXFxM1f2EhoUDT5RXlUBm4XmbgeQFJfUSX4CM69epBPjrQhKIDtmaA2Gpnsb4AjBPTiNAbm4eOAL5QXoJgLtFtSUfNzRErsuSVSRfNwF2RUTWWgAsMXIU8oP0EmDL1rBaC9C2vSs4CvlBpgB8yReyC8IckEiQrVkQmjKSmti4OxuMOQhjXa8og7DM+OYnZodDcdlDcQQw4jRUVkA+QigBjLYQkxWSL5wAtKmIraHbwMjkCyeAUZJxskrkCymAl/d4qsWY3gOxrCL5Qgog8oaMrDL5Qgpw5uw5KgGwiM6o5AspABZR0G7Ka114IWtEvpACILzHTaD6CiJ27wHRVrgXciJqfbyxNps6hdb74h7MwloALQ5myRq++SJA1aOJYeHbVW2cbOfk2zycizWytLVgDx89MiT5qalpkJen/ulnRQIkXfybSgCMiZOnGI78x4+fkIqehk1akEMGQpl1DBoyXNcCDVln8rFAA805hCzQYDmm+KJEKSUllboxVdWVsCvdR7PZzuuw8edgsUuUWMuUsLjtzt271A3KK86AzZcG6zLgokeFrepP7kV6CDRBZSlTRTeV7JwczURIVED+73+cMEaZ6gvMW7CYWgAMHNyuZWSoLkKiAvKjft3P5NLLrVBbqVUBmi/hG6eWCImM5OPsJiBwLbNVAZpH8TXrSEhkNkTCh17+zUrqnFHeKyKwko9WmuhNxNL2F2OBFgMytV2Nf0Ag80NgdHTvRryjWURIZCAf0yO4a6fEShO7K60sdpgMm2g2bN42qKVRzLWLy/6j7m4OHY4hgittq5bbrkyWZRZLEfFgVvpgkpMz8aGIPhRD6tLUQH5+AWzavAU6uLmr0r7ZfvNASNM+PI6CGVA1HlJyciaJvxemfWg3X1tzbXQ2TE5OgaCfgkkfr6ZpH6ZVtE5LKLKtRDcUPB+q1gNLNQL77F59+hHrA/R3rmlb6Td3Admv6Nyth+JLH94UWKYltG1lzdkFEqEFCRKnwDdfL2s1VayL0UsN7eB5EyepEEuXrdD1kgfVzLvxjWFdLUsCBO6B790XBYa3rz8YfViRRaTEIbALxSOZdnWBAxqz8iZWshE4gC9b/i08f/4c7PIKE1wIseaPJI0DN5p4Xdrg0Jf4dOvxKbnEx+GuscJ7WnbsjFBtBS1RJgIx9RF36rTjXWP1KnCFi4ktv3kLoXmrNpoSj8bda79fD5mZt0BUCHGVoX9AILkfUullDHiqAVfIWOnJsgkEjn6Zp9VqJdufOHjjm4uXAo3zmUT2pGte5ok/42oVfYpwUx03e+7dvy9c92I4ARwRpgCcYQrAGaYAnGEKwBmmAJxhCsAZpgCcYQoAfPE/5NBfqNY9bKkAAAAASUVORK5CYII="
-  },
   "categories": [
     "CONVERSIONS",
     "ANALYTICS"
@@ -592,376 +595,254 @@ const rounded = Math.floor(units / step) + (up ? 1 : 0);
 return (negative && rounded !== 0 ? -rounded : rounded) / scale;
 
 
-___WEB_PERMISSIONS___
-
-[]
-
-
 ___TESTS___
 
 scenarios:
-- name: "Net order without returns"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(40);
-- name: "Synthetic order with all costs"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(40);
-- name: "Expected revenue ignores all costs"
-  code: |-
-    assertThat(runCode({"metric":"revenue","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(160);
-- name: "Margin derives identical cost exactly once"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"margin","costOfGoods":999,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"grossMargin":40})).isStrictlyEqualTo(40);
-- name: "COGS ignores stale margin"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"grossMargin":-100})).isStrictlyEqualTo(40);
-- name: "Net basis ignores stray VAT"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value","vatRate":"bad"})).isStrictlyEqualTo(40);
-- name: "Zero VAT on gross price"
-  code: |-
-    assertThat(runCode({"metric":"revenue","orderValue":100,"priceBasis":"gross","returnRate":0,"decimals":"2","output":"value","vatRate":"0"})).isStrictlyEqualTo(100);
-- name: "Reduced VAT at 5 percent"
-  code: |-
-    assertThat(runCode({"metric":"revenue","orderValue":105,"priceBasis":"gross","returnRate":0,"decimals":"2","output":"value","vatRate":5})).isStrictlyEqualTo(100);
-- name: "Reduced VAT at 8 percent"
-  code: |-
-    assertThat(runCode({"metric":"revenue","orderValue":108,"priceBasis":"gross","returnRate":0,"decimals":"2","output":"value","vatRate":8})).isStrictlyEqualTo(100);
-- name: "Fractional VAT at seven point seven percent"
-  code: |-
-    assertThat(runCode({"metric":"revenue","orderValue":"107.7","priceBasis":"gross","returnRate":0,"decimals":"2","output":"value","vatRate":"7.7"})).isStrictlyEqualTo(100);
-- name: "VAT boundary at 100 percent"
-  code: |-
-    assertThat(runCode({"metric":"revenue","orderValue":100,"priceBasis":"gross","returnRate":0,"decimals":"2","output":"value","vatRate":100})).isStrictlyEqualTo(50);
-- name: "Zero returns make recovery irrelevant"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":60,"recoveryRate":0,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(40);
-- name: "Full return and full recovery"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":100,"costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(0);
-- name: "Full return without recovery"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":100,"costMethod":"amount","costOfGoods":60,"recoveryRate":0,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(-60);
-- name: "Full return with loss of stock and fees"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":100,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(-56);
-- name: "Full return keeps operating costs"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":100,"costMethod":"amount","costOfGoods":120,"recoveryRate":100,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(-26);
-- name: "Half of orders returned without recovery"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":50,"costMethod":"amount","costOfGoods":60,"recoveryRate":0,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(-10);
-- name: "Half of orders returned with half recovery"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":50,"costMethod":"amount","costOfGoods":60,"recoveryRate":50,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(5);
-- name: "Full return cancels revenue"
-  code: |-
-    assertThat(runCode({"metric":"revenue","orderValue":100,"priceBasis":"net","returnRate":"100","decimals":"2","output":"value"})).isStrictlyEqualTo(0);
-- name: "Loss on retained sale"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":125,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(-25);
-- name: "Negative margin is valid"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"margin","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value","grossMargin":"-25"})).isStrictlyEqualTo(-25);
-- name: "Minimum margin"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"margin","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value","grossMargin":-1000})).isStrictlyEqualTo(-1000);
-- name: "Break even at zero margin"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"margin","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value","grossMargin":"0"})).isStrictlyEqualTo(0);
-- name: "Full margin"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"margin","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value","grossMargin":100})).isStrictlyEqualTo(100);
-- name: "Free item consumes stock"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":0,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(-60);
-- name: "Zero cost is known"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":"0","recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(100);
-- name: "Zero order and zero cost"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":0,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":0,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(0);
-- name: "Accept trimmed decimal strings"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":" 100.0000 ","priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":"060.00","recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(40);
-- name: "Excluded costs ignore stale fields"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value","shipping":"bad","payment":-1})).isStrictlyEqualTo(40);
-- name: "Revenue needs no cost policy"
-  code: |-
-    assertThat(runCode({"metric":"revenue","orderValue":100,"priceBasis":"net","returnRate":0,"decimals":"2","output":"value","costMethod":"bad","recoveryRate":120})).isStrictlyEqualTo(100);
-- name: "Positive half cent"
-  code: |-
-    assertThat(runCode({"metric":"revenue","orderValue":"1.005","priceBasis":"net","returnRate":0,"decimals":"2","output":"value"})).isStrictlyEqualTo(1.01);
-- name: "Negative half cent"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":0,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":"1.005","recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(-1.01);
-- name: "Tiny loss rounds to unsigned zero"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":0,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":"0.0049","recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(0);
-- name: "Zero decimal places"
-  code: |-
-    assertThat(runCode({"metric":"revenue","orderValue":"2.5","priceBasis":"net","returnRate":0,"decimals":"0","output":"value"})).isStrictlyEqualTo(3);
-- name: "Three decimal places"
-  code: |-
-    assertThat(runCode({"metric":"revenue","orderValue":"1.2345","priceBasis":"net","returnRate":0,"decimals":"3","output":"value"})).isStrictlyEqualTo(1.235);
-- name: "Four places at an exact half"
-  code: |-
-    assertThat(runCode({"metric":"revenue","orderValue":"0.0001","priceBasis":"net","returnRate":50,"decimals":"4","output":"value"})).isStrictlyEqualTo(0.0001);
-- name: "Do not round net before returns"
-  code: |-
-    assertThat(runCode({"metric":"revenue","orderValue":"0.02","priceBasis":"gross","returnRate":70,"decimals":"2","output":"value","vatRate":23})).isStrictlyEqualTo(0);
-- name: "Maximum supported amount"
-  code: |-
-    assertThat(runCode({"metric":"revenue","orderValue":"999999999.9999","priceBasis":"net","returnRate":0,"decimals":"4","output":"value"})).isStrictlyEqualTo(999999999.9999);
-- name: "Valid diagnostic for a loss"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":140,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"status"})).isStrictlyEqualTo("OK");
-- name: "Empty template returns undefined"
-  code: |-
-    assertThat(runCode({})).isStrictlyEqualTo(undefined);
-- name: "No amount"
-  code: |-
-    assertThat(runCode({"metric":"contribution","priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(undefined);
-- name: "Gross requires VAT"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
-- name: "No cost"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(undefined);
-- name: "No return estimate"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(undefined);
-- name: "No recovery assumption"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":60,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(undefined);
-- name: "No included payment"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
-- name: "No output mode"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2"})).isStrictlyEqualTo(undefined);
-- name: "No decimals selection"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","output":"value"})).isStrictlyEqualTo(undefined);
-- name: "No metric"
-  code: |-
-    assertThat(runCode({"orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(undefined);
-- name: "Margin method requires margin"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"margin","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(undefined);
-- name: "Explicit blank is missing"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":" ","priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"status"})).isStrictlyEqualTo("MISSING:orderValue");
-- name: "Null is missing"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":null,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"status"})).isStrictlyEqualTo("MISSING:costOfGoods");
-- name: "Included cost cannot silently vanish"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"status","vatRate":23,"fulfillment":5,"payment":3,"returnHandling":10})).isStrictlyEqualTo("MISSING:shipping");
-- name: "First invalid field is named"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":-10,"priceBasis":"net","returnRate":105,"costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"status"})).isStrictlyEqualTo("INVALID:orderValue");
-- name: "Missing VAT diagnostic"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"status","fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo("MISSING:vatRate");
-- name: "Malformed percentage diagnostic"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":"20%","costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"status"})).isStrictlyEqualTo("INVALID:returnRate");
-- name: "Comma separator"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":"1,25","priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
-- name: "Partial number"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":"12 USD","priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
-- name: "Exponent string"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":"1e2","priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
-- name: "Hex string"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":"0xff","priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
-- name: "Boolean"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":false,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
-- name: "Array"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":[10],"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
-- name: "Map"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":{},"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
-- name: "Negative sale"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":-1,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
-- name: "Excess precision"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":"10.12345","priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
-- name: "Amount limit"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":1000000000,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
-- name: "Invalid price basis"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"auto","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
-- name: "Negative VAT"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":-1,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
-- name: "VAT overflow"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":101,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
-- name: "Negative probability"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":-0.01,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
-- name: "Return rate overflow"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":"100.0001","costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
-- name: "Recovery overflow"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":101,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
-- name: "Negative product cost"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":-1,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
-- name: "Negative fulfillment"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":-1,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
-- name: "Invalid method"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"both","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
-- name: "Unknown operating mode"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"yes","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
-- name: "Invalid decimals"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"1","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
-- name: "Invalid metric"
-  code: |-
-    assertThat(runCode({"metric":"profit","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
-- name: "Invalid output mode"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"text","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
-- name: "Margin above 100"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"margin","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value","grossMargin":101})).isStrictlyEqualTo(undefined);
-- name: "Margin below minimum"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"margin","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value","grossMargin":-1001})).isStrictlyEqualTo(undefined);
-- name: "Full returns explicitly selected"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"full","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo(40);
-- name: "Full returns ignore stale conditional shares"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"full","refundShare":"bad","returnedCostShare":200})).isStrictlyEqualTo(40);
-- name: "Partial order with different refund and stock shares"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo(49.2);
-- name: "Partial order using margin"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"margin","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":40,"grossMargin":40})).isStrictlyEqualTo(49.2);
-- name: "Revenue alone needs no returned cost share"
-  code: |-
-    assertThat(runCode({"metric":"revenue","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50})).isStrictlyEqualTo(180);
-- name: "Revenue ignores malformed cost share"
-  code: |-
-    assertThat(runCode({"metric":"revenue","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":"?"})).isStrictlyEqualTo(180);
-- name: "Partial model reproduces a full return"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":100,"returnedCostShare":100})).isStrictlyEqualTo(40);
-- name: "No recovery on partial returns"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":0,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo(42);
-- name: "Complete recovery on partial returns"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":100,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo(51.6);
-- name: "No affected orders despite partial mode"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":0,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo(64);
-- name: "All orders affected once"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":100,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo(-10);
-- name: "Refund without inventory return"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":0})).isStrictlyEqualTo(42);
-- name: "Stock returned without refund"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":0,"returnedCostShare":40})).isStrictlyEqualTo(69.2);
-- name: "Fixed costs and handling while shares zero"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":0,"returnedCostShare":0})).isStrictlyEqualTo(62);
-- name: "Partial loss keeps its sign"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":50,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":100,"returnedCostShare":80})).isStrictlyEqualTo(-5);
-- name: "Absent refund share fails"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","returnedCostShare":40})).isStrictlyEqualTo(undefined);
-- name: "Absent share identified"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"status","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","returnedCostShare":40})).isStrictlyEqualTo("MISSING:refundShare");
-- name: "Missing returned cost share on contribution"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50})).isStrictlyEqualTo(undefined);
-- name: "Empty cost share identified"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"status","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":" "})).isStrictlyEqualTo("MISSING:returnedCostShare");
-- name: "Share above 100 refused"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":"100.0001","returnedCostShare":40})).isStrictlyEqualTo(undefined);
-- name: "Negative share identified"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"sign","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":-1})).isStrictlyEqualTo("INVALID:returnedCostShare");
-- name: "Blank model is not legacy"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"status","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo("MISSING:returnModel");
-- name: "Invalid return model"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"auto","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo(undefined);
-- name: "Return model error reported before rate"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":103,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"status","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"auto","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo("INVALID:returnModel");
-- name: "Positive sign before rounding"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"sign","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo("POSITIVE");
-- name: "Negative sign before rounding"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":100,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"sign","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo("NEGATIVE");
-- name: "Exact break even sign"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":100,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"sign"})).isStrictlyEqualTo("ZERO");
-- name: "Loss too small for one cent"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":"100.0001","recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"sign"})).isStrictlyEqualTo("NEGATIVE");
-- name: "Profit too small for one cent"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":"99.9999","recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"sign"})).isStrictlyEqualTo("POSITIVE");
-- name: "VAT and margin cancel exactly"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"margin","costOfGoods":120,"recoveryRate":75,"operatingCosts":"exclude","decimals":"2","output":"sign","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":30,"returnedCostShare":40,"grossMargin":0})).isStrictlyEqualTo("ZERO");
-- name: "Nonzero inventory recovery below smallest output"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":"0.0001","priceBasis":"net","returnRate":"0.0001","costMethod":"amount","costOfGoods":"0.0001","recoveryRate":"0.0001","operatingCosts":"exclude","decimals":"2","output":"sign","returnModel":"partial","refundShare":0,"returnedCostShare":"0.0001"})).isStrictlyEqualTo("POSITIVE");
-- name: "Invalid value in sign mode"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":"abc","priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"sign"})).isStrictlyEqualTo("INVALID:orderValue");
-- name: "Partial zero rate still validates shares"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":0,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"sign","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","returnedCostShare":40})).isStrictlyEqualTo("MISSING:refundShare");
-- name: "Maximum partial cost uses all blocks"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":"999999999.9999","priceBasis":"net","returnRate":0,"costMethod":"margin","costOfGoods":120,"recoveryRate":75,"operatingCosts":"exclude","decimals":"4","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":40,"grossMargin":-1000})).isStrictlyEqualTo(-9999999999.999);
-- name: "Fractional shares on net price"
-  code: |-
-    assertThat(runCode({"metric":"revenue","orderValue":100,"priceBasis":"net","returnRate":"25","costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value","returnModel":"partial","refundShare":"50.0000"})).isStrictlyEqualTo(87.5);
-- name: "Partial return cost is per event not per unit"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":50,"costMethod":"margin","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":106,"returnModel":"partial","refundShare":100,"returnedCostShare":40,"grossMargin":100})).isStrictlyEqualTo(31);
-- name: "Subcent partial result negative"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":77,"costMethod":"amount","costOfGoods":120,"recoveryRate":56,"operatingCosts":"include","decimals":"2","output":"sign","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo("NEGATIVE");
-- name: "Subcent partial result positive"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":74,"costMethod":"amount","costOfGoods":120,"recoveryRate":49,"operatingCosts":"include","decimals":"2","output":"sign","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo("POSITIVE");
-- name: "Partial loss rounded to neutral display"
-  code: |-
-    assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":77,"costMethod":"amount","costOfGoods":120,"recoveryRate":56,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo(0);
+- name: Net order without returns
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(40);
+- name: Synthetic order with all costs
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(40);
+- name: Expected revenue ignores all costs
+  code: assertThat(runCode({"metric":"revenue","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(160);
+- name: Margin derives identical cost exactly once
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"margin","costOfGoods":999,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"grossMargin":40})).isStrictlyEqualTo(40);
+- name: COGS ignores stale margin
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"grossMargin":-100})).isStrictlyEqualTo(40);
+- name: Net basis ignores stray VAT
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value","vatRate":"bad"})).isStrictlyEqualTo(40);
+- name: Zero VAT on gross price
+  code: assertThat(runCode({"metric":"revenue","orderValue":100,"priceBasis":"gross","returnRate":0,"decimals":"2","output":"value","vatRate":"0"})).isStrictlyEqualTo(100);
+- name: Reduced VAT at 5 percent
+  code: assertThat(runCode({"metric":"revenue","orderValue":105,"priceBasis":"gross","returnRate":0,"decimals":"2","output":"value","vatRate":5})).isStrictlyEqualTo(100);
+- name: Reduced VAT at 8 percent
+  code: assertThat(runCode({"metric":"revenue","orderValue":108,"priceBasis":"gross","returnRate":0,"decimals":"2","output":"value","vatRate":8})).isStrictlyEqualTo(100);
+- name: Fractional VAT at seven point seven percent
+  code: assertThat(runCode({"metric":"revenue","orderValue":"107.7","priceBasis":"gross","returnRate":0,"decimals":"2","output":"value","vatRate":"7.7"})).isStrictlyEqualTo(100);
+- name: VAT boundary at 100 percent
+  code: assertThat(runCode({"metric":"revenue","orderValue":100,"priceBasis":"gross","returnRate":0,"decimals":"2","output":"value","vatRate":100})).isStrictlyEqualTo(50);
+- name: Zero returns make recovery irrelevant
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":60,"recoveryRate":0,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(40);
+- name: Full return and full recovery
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":100,"costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(0);
+- name: Full return without recovery
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":100,"costMethod":"amount","costOfGoods":60,"recoveryRate":0,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(-60);
+- name: Full return with loss of stock and fees
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":100,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(-56);
+- name: Full return keeps operating costs
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":100,"costMethod":"amount","costOfGoods":120,"recoveryRate":100,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(-26);
+- name: Half of orders returned without recovery
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":50,"costMethod":"amount","costOfGoods":60,"recoveryRate":0,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(-10);
+- name: Half of orders returned with half recovery
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":50,"costMethod":"amount","costOfGoods":60,"recoveryRate":50,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(5);
+- name: Full return cancels revenue
+  code: assertThat(runCode({"metric":"revenue","orderValue":100,"priceBasis":"net","returnRate":"100","decimals":"2","output":"value"})).isStrictlyEqualTo(0);
+- name: Loss on retained sale
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":125,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(-25);
+- name: Negative margin is valid
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"margin","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value","grossMargin":"-25"})).isStrictlyEqualTo(-25);
+- name: Minimum margin
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"margin","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value","grossMargin":-1000})).isStrictlyEqualTo(-1000);
+- name: Break even at zero margin
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"margin","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value","grossMargin":"0"})).isStrictlyEqualTo(0);
+- name: Full margin
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"margin","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value","grossMargin":100})).isStrictlyEqualTo(100);
+- name: Free item consumes stock
+  code: assertThat(runCode({"metric":"contribution","orderValue":0,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(-60);
+- name: Zero cost is known
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":"0","recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(100);
+- name: Zero order and zero cost
+  code: assertThat(runCode({"metric":"contribution","orderValue":0,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":0,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(0);
+- name: Accept trimmed decimal strings
+  code: assertThat(runCode({"metric":"contribution","orderValue":" 100.0000 ","priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":"060.00","recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(40);
+- name: Excluded costs ignore stale fields
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value","shipping":"bad","payment":-1})).isStrictlyEqualTo(40);
+- name: Revenue needs no cost policy
+  code: assertThat(runCode({"metric":"revenue","orderValue":100,"priceBasis":"net","returnRate":0,"decimals":"2","output":"value","costMethod":"bad","recoveryRate":120})).isStrictlyEqualTo(100);
+- name: Positive half cent
+  code: assertThat(runCode({"metric":"revenue","orderValue":"1.005","priceBasis":"net","returnRate":0,"decimals":"2","output":"value"})).isStrictlyEqualTo(1.01);
+- name: Negative half cent
+  code: assertThat(runCode({"metric":"contribution","orderValue":0,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":"1.005","recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(-1.01);
+- name: Tiny loss rounds to unsigned zero
+  code: assertThat(runCode({"metric":"contribution","orderValue":0,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":"0.0049","recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(0);
+- name: Zero decimal places
+  code: assertThat(runCode({"metric":"revenue","orderValue":"2.5","priceBasis":"net","returnRate":0,"decimals":"0","output":"value"})).isStrictlyEqualTo(3);
+- name: Three decimal places
+  code: assertThat(runCode({"metric":"revenue","orderValue":"1.2345","priceBasis":"net","returnRate":0,"decimals":"3","output":"value"})).isStrictlyEqualTo(1.235);
+- name: Four places at an exact half
+  code: assertThat(runCode({"metric":"revenue","orderValue":"0.0001","priceBasis":"net","returnRate":50,"decimals":"4","output":"value"})).isStrictlyEqualTo(0.0001);
+- name: Do not round net before returns
+  code: assertThat(runCode({"metric":"revenue","orderValue":"0.02","priceBasis":"gross","returnRate":70,"decimals":"2","output":"value","vatRate":23})).isStrictlyEqualTo(0);
+- name: Maximum supported amount
+  code: assertThat(runCode({"metric":"revenue","orderValue":"999999999.9999","priceBasis":"net","returnRate":0,"decimals":"4","output":"value"})).isStrictlyEqualTo(999999999.9999);
+- name: Valid diagnostic for a loss
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":140,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"status"})).isStrictlyEqualTo("OK");
+- name: Empty template returns undefined
+  code: assertThat(runCode({})).isStrictlyEqualTo(undefined);
+- name: No amount
+  code: assertThat(runCode({"metric":"contribution","priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(undefined);
+- name: Gross requires VAT
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
+- name: No cost
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(undefined);
+- name: No return estimate
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(undefined);
+- name: No recovery assumption
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":60,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(undefined);
+- name: No included payment
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
+- name: No output mode
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2"})).isStrictlyEqualTo(undefined);
+- name: No decimals selection
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","output":"value"})).isStrictlyEqualTo(undefined);
+- name: No metric
+  code: assertThat(runCode({"orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(undefined);
+- name: Margin method requires margin
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"margin","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value"})).isStrictlyEqualTo(undefined);
+- name: Explicit blank is missing
+  code: assertThat(runCode({"metric":"contribution","orderValue":" ","priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"status"})).isStrictlyEqualTo("MISSING:orderValue");
+- name: Null is missing
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":null,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"status"})).isStrictlyEqualTo("MISSING:costOfGoods");
+- name: Included cost cannot silently vanish
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"status","vatRate":23,"fulfillment":5,"payment":3,"returnHandling":10})).isStrictlyEqualTo("MISSING:shipping");
+- name: First invalid field is named
+  code: assertThat(runCode({"metric":"contribution","orderValue":-10,"priceBasis":"net","returnRate":105,"costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"status"})).isStrictlyEqualTo("INVALID:orderValue");
+- name: Missing VAT diagnostic
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"status","fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo("MISSING:vatRate");
+- name: Malformed percentage diagnostic
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":"20%","costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"status"})).isStrictlyEqualTo("INVALID:returnRate");
+- name: Comma separator
+  code: assertThat(runCode({"metric":"contribution","orderValue":"1,25","priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
+- name: Partial number
+  code: assertThat(runCode({"metric":"contribution","orderValue":"12 USD","priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
+- name: Exponent string
+  code: assertThat(runCode({"metric":"contribution","orderValue":"1e2","priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
+- name: Hex string
+  code: assertThat(runCode({"metric":"contribution","orderValue":"0xff","priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
+- name: Boolean
+  code: assertThat(runCode({"metric":"contribution","orderValue":false,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
+- name: Array
+  code: assertThat(runCode({"metric":"contribution","orderValue":[10],"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
+- name: Map
+  code: assertThat(runCode({"metric":"contribution","orderValue":{},"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
+- name: Negative sale
+  code: assertThat(runCode({"metric":"contribution","orderValue":-1,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
+- name: Excess precision
+  code: assertThat(runCode({"metric":"contribution","orderValue":"10.12345","priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
+- name: Amount limit
+  code: assertThat(runCode({"metric":"contribution","orderValue":1000000000,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
+- name: Invalid price basis
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"auto","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
+- name: Negative VAT
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":-1,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
+- name: VAT overflow
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":101,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
+- name: Negative probability
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":-0.01,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
+- name: Return rate overflow
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":"100.0001","costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
+- name: Recovery overflow
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":101,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
+- name: Negative product cost
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":-1,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
+- name: Negative fulfillment
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":-1,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
+- name: Invalid method
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"both","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
+- name: Unknown operating mode
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"yes","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
+- name: Invalid decimals
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"1","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
+- name: Invalid metric
+  code: assertThat(runCode({"metric":"profit","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
+- name: Invalid output mode
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"text","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10})).isStrictlyEqualTo(undefined);
+- name: Margin above 100
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"margin","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value","grossMargin":101})).isStrictlyEqualTo(undefined);
+- name: Margin below minimum
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"margin","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value","grossMargin":-1001})).isStrictlyEqualTo(undefined);
+- name: Full returns explicitly selected
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"full","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo(40);
+- name: Full returns ignore stale conditional shares
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"full","refundShare":"bad","returnedCostShare":200})).isStrictlyEqualTo(40);
+- name: Partial order with different refund and stock shares
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo(49.2);
+- name: Partial order using margin
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"margin","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":40,"grossMargin":40})).isStrictlyEqualTo(49.2);
+- name: Revenue alone needs no returned cost share
+  code: assertThat(runCode({"metric":"revenue","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50})).isStrictlyEqualTo(180);
+- name: Revenue ignores malformed cost share
+  code: assertThat(runCode({"metric":"revenue","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":"?"})).isStrictlyEqualTo(180);
+- name: Partial model reproduces a full return
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":100,"returnedCostShare":100})).isStrictlyEqualTo(40);
+- name: No recovery on partial returns
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":0,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo(42);
+- name: Complete recovery on partial returns
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":100,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo(51.6);
+- name: No affected orders despite partial mode
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":0,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo(64);
+- name: All orders affected once
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":100,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo(-10);
+- name: Refund without inventory return
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":0})).isStrictlyEqualTo(42);
+- name: Stock returned without refund
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":0,"returnedCostShare":40})).isStrictlyEqualTo(69.2);
+- name: Fixed costs and handling while shares zero
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":0,"returnedCostShare":0})).isStrictlyEqualTo(62);
+- name: Partial loss keeps its sign
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":50,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":100,"returnedCostShare":80})).isStrictlyEqualTo(-5);
+- name: Absent refund share fails
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","returnedCostShare":40})).isStrictlyEqualTo(undefined);
+- name: Absent share identified
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"status","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","returnedCostShare":40})).isStrictlyEqualTo("MISSING:refundShare");
+- name: Missing returned cost share on contribution
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50})).isStrictlyEqualTo(undefined);
+- name: Empty cost share identified
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"status","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":"
+    "})).isStrictlyEqualTo("MISSING:returnedCostShare");
+- name: Share above 100 refused
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":"100.0001","returnedCostShare":40})).isStrictlyEqualTo(undefined);
+- name: Negative share identified
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"sign","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":-1})).isStrictlyEqualTo("INVALID:returnedCostShare");
+- name: Blank model is not legacy
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"status","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo("MISSING:returnModel");
+- name: Invalid return model
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"auto","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo(undefined);
+- name: Return model error reported before rate
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":103,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"status","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"auto","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo("INVALID:returnModel");
+- name: Positive sign before rounding
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"sign","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo("POSITIVE");
+- name: Negative sign before rounding
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":100,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"sign","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo("NEGATIVE");
+- name: Exact break even sign
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":100,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"sign"})).isStrictlyEqualTo("ZERO");
+- name: Loss too small for one cent
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":"100.0001","recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"sign"})).isStrictlyEqualTo("NEGATIVE");
+- name: Profit too small for one cent
+  code: assertThat(runCode({"metric":"contribution","orderValue":100,"priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":"99.9999","recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"sign"})).isStrictlyEqualTo("POSITIVE");
+- name: VAT and margin cancel exactly
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":20,"costMethod":"margin","costOfGoods":120,"recoveryRate":75,"operatingCosts":"exclude","decimals":"2","output":"sign","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":30,"returnedCostShare":40,"grossMargin":0})).isStrictlyEqualTo("ZERO");
+- name: Nonzero inventory recovery below smallest output
+  code: assertThat(runCode({"metric":"contribution","orderValue":"0.0001","priceBasis":"net","returnRate":"0.0001","costMethod":"amount","costOfGoods":"0.0001","recoveryRate":"0.0001","operatingCosts":"exclude","decimals":"2","output":"sign","returnModel":"partial","refundShare":0,"returnedCostShare":"0.0001"})).isStrictlyEqualTo("POSITIVE");
+- name: Invalid value in sign mode
+  code: assertThat(runCode({"metric":"contribution","orderValue":"abc","priceBasis":"net","returnRate":0,"costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"sign"})).isStrictlyEqualTo("INVALID:orderValue");
+- name: Partial zero rate still validates shares
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":0,"costMethod":"amount","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"sign","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","returnedCostShare":40})).isStrictlyEqualTo("MISSING:refundShare");
+- name: Maximum partial cost uses all blocks
+  code: assertThat(runCode({"metric":"contribution","orderValue":"999999999.9999","priceBasis":"net","returnRate":0,"costMethod":"margin","costOfGoods":120,"recoveryRate":75,"operatingCosts":"exclude","decimals":"4","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":40,"grossMargin":-1000})).isStrictlyEqualTo(-9999999999.999);
+- name: Fractional shares on net price
+  code: assertThat(runCode({"metric":"revenue","orderValue":100,"priceBasis":"net","returnRate":"25","costMethod":"amount","costOfGoods":60,"recoveryRate":100,"operatingCosts":"exclude","decimals":"2","output":"value","returnModel":"partial","refundShare":"50.0000"})).isStrictlyEqualTo(87.5);
+- name: Partial return cost is per event not per unit
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":50,"costMethod":"margin","costOfGoods":120,"recoveryRate":75,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":106,"returnModel":"partial","refundShare":100,"returnedCostShare":40,"grossMargin":100})).isStrictlyEqualTo(31);
+- name: Subcent partial result negative
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":77,"costMethod":"amount","costOfGoods":120,"recoveryRate":56,"operatingCosts":"include","decimals":"2","output":"sign","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo("NEGATIVE");
+- name: Subcent partial result positive
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":74,"costMethod":"amount","costOfGoods":120,"recoveryRate":49,"operatingCosts":"include","decimals":"2","output":"sign","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo("POSITIVE");
+- name: Partial loss rounded to neutral display
+  code: assertThat(runCode({"metric":"contribution","orderValue":246,"priceBasis":"gross","returnRate":77,"costMethod":"amount","costOfGoods":120,"recoveryRate":56,"operatingCosts":"include","decimals":"2","output":"value","vatRate":23,"fulfillment":5,"payment":3,"shipping":8,"returnHandling":10,"returnModel":"partial","refundShare":50,"returnedCostShare":40})).isStrictlyEqualTo(0);
 
 
 ___NOTES___
 
 GrowthWinger Profit-Based Conversion Value | Claim Winger sp. z o.o. | Apache-2.0
+
+
