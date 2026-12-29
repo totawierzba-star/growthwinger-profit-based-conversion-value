@@ -21,7 +21,7 @@ Zero is a valid result. Negative contribution remains negative subject to precis
 
 ## Status and support
 
-This is the reviewed, testable release candidate (RC2). It is **not yet listed** in the Google Tag Manager Community Template Gallery. The repository contains the complete variable template, including sandboxed JavaScript and test scenarios.
+The official template export was submitted to the Google Tag Manager Community Template Gallery on 29 December 2026 after 120 native GTM tests passed. It is **awaiting Gallery review**; public listing is not yet confirmed. The repository contains the complete variable template, including sandboxed JavaScript and test scenarios.
 
 Please open an issue for reproducible bugs or feature requests. Include the version and **synthetic** input values, expected and actual output, and where the issue occurred. Do not share production container exports, customer data or confidential financial figures.
 
